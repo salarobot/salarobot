@@ -4,6 +4,7 @@
 - 🔭 I’m currently working on a **Novel DRL** algorithm for the humanoid.
 - 📫 How to reach me by the salarmokhtari0@gmail.com
 
+**Research Interests:** RL, Deep RL and Humanoids. 
 
 <!--
 **salarobot/salarobot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
