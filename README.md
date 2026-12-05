@@ -1,5 +1,5 @@
 <h3 align="center"> Hi, I'm </h2>
-<h2 align="center"> Salar Mokhtari Laleh </h2>
+<h1 align="center"> Salar Mokhtari Laleh </h2>
 
 
 
