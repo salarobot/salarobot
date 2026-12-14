@@ -148,3 +148,4 @@ Open to research collaborations and PhD opportunities in robotics and artificial
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:173A56,100:087E8B&height=100&section=footer" />
 
 </div>
+.
